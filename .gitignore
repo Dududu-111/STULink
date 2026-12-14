@@ -1,0 +1,27 @@
+# Rust build output
+/target/
+/dist/
+**/*.rs.bk
+
+# Local runtime data, logs, databases and secrets (never commit)
+*.log
+*.dat
+*.db
+*.sqlite
+*.pem
+*.key
+/data/
+/logs/
+/.stulink/
+
+# Developer/scratch files
+/.tmp/
+/.vscode/
+__pycache__/
+*.pyc
+*.pdb
+*.tmp
+*.bak
+
+# Private hand-in document (kept locally only, never published)
+/项目介绍.md
